@@ -1,0 +1,188 @@
+/* === GLOBAL FIXES === */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* === Responsive para pantallas medianas (tablets) === */
+@media (max-width: 1024px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 15px 20px;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+
+  .find {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  #search {
+    width: 100%;
+    max-width: 280px;
+    font-size: 0.9rem;
+    height: 28px;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  header nav ul li {
+    margin: 5px 0;
+  }
+
+  .container {
+    margin-top: 4rem;
+    height: auto;
+    padding: 0 20px;
+  }
+
+  .character {
+    width: 90%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  #img {
+    width: 100%;
+    height: auto;
+  }
+
+  .all-characters {
+    padding: 0 20px;
+    justify-content: center;
+    height: auto;
+    gap: 16px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .boxCha {
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .boxCha img {
+    width: 100%;
+    height: auto;
+  }
+
+  .nextCha {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .btn-next {
+    width: 80%;
+    max-width: 200px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+
+  .letter {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  footer {
+    position: relative;
+    padding: 20px;
+  }
+}
+
+/* === Responsive para móviles (pantallas pequeñas) === */
+@media (max-width: 480px) {
+  header {
+    padding: 15px;
+  }
+
+  .logo {
+    font-size: 1rem;
+    text-align: center;
+    margin: 0;
+  }
+
+  .letter {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .btn-next {
+    font-size: 0.85rem;
+    height: 32px;
+  }
+
+  #search {
+    font-size: 0.85rem;
+    height: 26px;
+    width: 100%;
+    max-width: 240px;
+  }
+
+  .container {
+    height: auto;
+    padding: 0 10px;
+  }
+
+  #img {
+    margin-bottom: 20px;
+  }
+
+  .character {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .nextCha {
+    padding-top: 80px;
+  }
+
+  .boxCha {
+    width: 100%;
+    max-width: 220px;
+    padding: 10px;
+  }
+
+  .boxCha img {
+    width: 100%;
+    height: auto;
+  }
+
+  .all-characters {
+    padding: 0 10px;
+    gap: 12px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  footer {
+    font-size: 0.9rem;
+    padding: 15px;
+    position: relative;
+  }
+
+  .fa-magnifying-glass {
+    font-size: 0.9rem;
+  }
+}

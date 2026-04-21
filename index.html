@@ -7,6 +7,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/5499ffa70a.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
     <title>RickAndMorty</title>
 </head>
 <body>
@@ -20,12 +21,12 @@
         <nav>
             <ul>
                 <a href=""><li>Start</li></a>
-                <a href=""><li>Characters</li></a>
+                <a href="#characterID"><li>Characters</li></a>
             </ul>
         </nav>
     </header>
     <main>
-        <section class="container">
+        <section  class="container">
             <article class="character">
                 <img id="img" src="source/swappy-20250702-170146.png" alt="Name of character">
                 <h2 id="name">Character Name</h2>
@@ -39,6 +40,13 @@
                 </div>
          </article>
         </section>
+        <div  class="nextCha">
+            <h2 class="letter">Characters</h2>
+            <button id="btn-next" class="btn-next">Next</button>
+        </div>
+
+        <section id="characterID" class="all-characters">
+        </section>
     </main>
     <footer>
         <div class="links">
@@ -50,5 +58,6 @@
 
 
     <script src="script.js"></script>
+    <script src="generate.js"></script>
 </body>
 </html>
